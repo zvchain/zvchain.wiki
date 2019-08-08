@@ -1,4 +1,4 @@
 Welcome to the zvchain wiki!
 
-简体中文
-English
+[简体中文](./zh)
+[English](./en)
