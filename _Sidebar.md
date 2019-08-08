@@ -17,7 +17,7 @@
 * [View Blockchain Information](https://github.com/zvchain/zvchain/wiki/wallet_operation_en#View-Blockchain-Information)
 
 ## Miner Operations
-* [Preparations](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#Preparations)
-* [Becoming a Miner](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#Becoming-a-Miner)
-* [Advanced Actions](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#Advanced-Actions)
-* [FAQ](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#FAQ)
+* [Preparations](https://github.com/zvchain/zvchain/wiki/miner_operation_en#Preparations)
+* [Becoming a Miner](https://github.com/zvchain/zvchain/wiki/miner_operation_en#Becoming-a-Miner)
+* [Advanced Actions](https://github.com/zvchain/zvchain/wiki/miner_operation_en#Advanced-Actions)
+* [FAQ](https://github.com/zvchain/zvchain/wiki/miner_operation_en#FAQ)
