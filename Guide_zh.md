@@ -28,9 +28,9 @@
 请记住该文件夹（`gzv_linux` / `gzv_mac`/`gzv_windows`）的路径，后续操作将需要访问该路径。
 
 
-> **如果想要使用钱包功能，请跳转：**[ZV 钱包用户手册](https://github.com/zvchain/zvchain/wiki/miner_operation_zh)
+> **如果想要使用钱包功能，请跳转：**[ZV 钱包用户手册](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh)
 
-> **如果想要成为矿工，请跳转：**[ZV 矿工手册](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh)
+> **如果想要成为矿工，请跳转：**[ZV 矿工手册](https://github.com/zvchain/zvchain/wiki/miner_operation_zh)
 
 
 
