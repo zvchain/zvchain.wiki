@@ -10,6 +10,11 @@
 * [矿工操作](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#矿工操作)
 * [常见问题](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#常见问题答疑)
 
+## 智能合约
+* [智能合约概述](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约概述)
+* [虚拟机](https://github.com/zvchain/zvchain/wiki/contract_zh#虚拟机)
+* [智能合约示例](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约示例)
+
 ## Wallet Operations
 * [The Basics](https://github.com/zvchain/zvchain/wiki/wallet_operation_en#The-Basics)
 * [Account](https://github.com/zvchain/zvchain/wiki/wallet_operation_en#Account)
@@ -21,3 +26,8 @@
 * [Becoming a Miner](https://github.com/zvchain/zvchain/wiki/miner_operation_en#Becoming-a-Miner)
 * [Advanced Actions](https://github.com/zvchain/zvchain/wiki/miner_operation_en#Advanced-Actions)
 * [FAQ](https://github.com/zvchain/zvchain/wiki/miner_operation_en#FAQ)
+
+## Contract
+* [SMART CONTRACT OVERVIEW](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-OVERVIEW)
+* [VIRTUAL MACHINE](https://github.com/zvchain/zvchain/wiki/contract_en#VIRTUAL-MACHINE)
+* [SMART CONTRACT DEMOS](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-DEMOS)
