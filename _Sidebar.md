@@ -28,6 +28,6 @@
 * [FAQ](https://github.com/zvchain/zvchain/wiki/miner_operation_en#FAQ)
 
 ## Contract
-* [Preparations](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-OVERVIEW)
-* [Becoming a Miner](https://github.com/zvchain/zvchain/wiki/contract_en#VIRTUAL-MACHINE)
-* [Advanced Actions](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-DEMOS)
+* [SMART CONTRACT OVERVIEW](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-OVERVIEW)
+* [VIRTUAL MACHINE](https://github.com/zvchain/zvchain/wiki/contract_en#VIRTUAL-MACHINE)
+* [SMART CONTRACT DEMOS](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-DEMOS)
