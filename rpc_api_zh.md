@@ -32,8 +32,8 @@ body 格式如下：
 
 ```json
 {
- "method": rpc method name,
- "params":rpc parameter,
+ "method": "rpc method name",
+ "params": "rpc parameter",
  "jsonrpc": "2.0",
  "id": "1"
  }
@@ -144,7 +144,7 @@ body 格式如下：
 
 ```json
 {
-"Target":0xed890e78fc5d07e85e66b7926d8370c095570abb5259e346438abd3ea7a56a8a,
+"Target":"0xed890e78fc5d07e85e66b7926d8370c095570abb5259e346438abd3ea7a56a8a",
 "Value":5.5,
 "Gas":100,
 "GasPrice":100,
