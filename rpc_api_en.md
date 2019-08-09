@@ -1,4 +1,4 @@
-# OVERVIEW
+# Overview
 
 #### ZVChain TestNet RPC Services A
 
@@ -41,7 +41,7 @@ Following is the format for `body`:
 
 
 
-# RPC SERVICES
+# RPC Services
 
 ### 1.Balance Enquiry
 
@@ -229,7 +229,7 @@ Return: the contract content is shown under `data`;
 
 
 
-#  LOCAL WALLET SERVICE
+#  Local Wallet Service
 
 #### Enable RPC Service in GZV Console
 
