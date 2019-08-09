@@ -258,6 +258,212 @@ class Foo(object):
 
 
 
+# SDK
+
+### 1.api-account
+
+#### Account
+
+##### Import Built-In Account Package
+
+```python
+import account
+```
+
+
+
+##### Get the Balance of an Account
+
+Parameter: `account address`;
+
+```python
+account.get_balance(str) int
+```
+
+
+
+##### Contract-Based Transfer
+
+Parameters: `account address`, `transfer amount`;
+
+```python
+account.transfer(str, int)         
+```
+
+
+
+##### Contract Call
+
+Parameters: `contract address`, `function name`, `ABI`;
+
+Return Message: `contract call result`;
+
+```python
+account.contract_call(str, str, str)                     
+```
+
+
+
+### 2.api-block
+
+#### Block
+
+##### Import Built-In Block Package
+
+```python
+import block
+```
+
+
+
+##### Get the Block Hash of a Given Block
+
+Parameter: `block number`
+
+Return: `hash of the given block`
+
+```python
+block.blockhash(int) str
+```
+
+
+
+##### Get the Miner's Address of the Current Block
+
+Return: `account address`
+
+```python
+block.coinbase() str
+```
+
+
+
+##### Get the Difficulty of the Current Block
+
+Return:`difficulty value`
+
+```python
+block.difficulty() int
+```
+
+
+
+##### Get the Block Number of the Current Block
+
+Return: `block number`
+
+```python
+block.number() int
+```
+
+
+
+##### Get the Timestamp of the Current Block
+
+Return: `timestamp`
+
+```python
+block.timestamp() int
+```
+
+
+
+##### Get the GAS Limit of a Transaction
+
+Return: `gaslimit`
+
+```python
+block.gaslimit() int
+```
+
+
+
+### 3.api-time
+
+#### Time
+
+##### Import Built-In Time Package
+
+```python
+import time
+```
+
+
+
+##### Get the Timestamp of the Current Block (same as block.timestamp)
+
+Return: `timestamp`
+
+```python
+time.time() int
+```
+
+
+
+##### The Time of a Year (365 Days), 365 * 24 * 60 * 60
+
+```python
+time.Year
+```
+
+
+
+##### The Time of a Month (30 Days), 30 * 24 * 60 * 60
+
+```python
+time.Month
+```
+
+
+
+##### The Time of an Hour, 60 * 60
+
+```python
+time.Hour
+```
+
+
+
+##### The Time of a Week, 7 * 24 * 60 * 60
+
+```python
+time.Week
+```
+
+
+
+##### The Time of a Day, 24 * 60 * 60
+
+```python
+time.Day
+```
+
+
+
+##### The Time of a Minute, 60
+
+```python
+time.Minute
+```
+
+
+
+##### The Time of a Second
+
+```python
+time.Second
+```
+
+
+
+##### The Total Days Since 0000-01-01 (can be used for calculating the date difference)
+
+```python
+time.ymd2ord(year=2018, month=1, day=1)
+```
+
+
+
 # SMART CONTRACT DEMOS
 
 ### 1.Token

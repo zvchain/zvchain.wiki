@@ -245,6 +245,178 @@ class Foo(object):
 
 
 
+# SDK
+
+### 1.api-account
+
+**引入账户内置包**
+
+```python
+import account
+```
+
+
+
+**获取账户余额**
+
+参数：账户地址
+
+```python
+account.get_balance(str) int
+```
+
+
+
+**合约转账**
+
+参数：账户地址，金额
+
+```python
+account.transfer(str, int)         
+```
+
+
+
+**调用合约**
+
+参数：合约地址，函数名，ABI
+
+返回：调用结果
+
+```python
+account.contract_call(str, str, str)                     
+```
+
+
+
+### 2.api-block
+
+**引入区块内置包**
+
+```python
+import block
+```
+
+
+
+**获取指定区块的区块哈希**
+
+参数：区块编号
+
+返回：区块哈希
+
+```python
+block.blockhash(int) str
+```
+
+
+
+**获取当前区块的矿工的地址**
+
+返回：账户地址
+
+```python
+block.coinbase() str
+```
+
+
+
+**获取当前区块的难度值**
+
+返回：难度值
+
+```python
+block.difficulty() int
+```
+
+
+
+### 3.api-time
+
+**引入时间内置包**
+
+```python
+import time
+```
+
+
+
+**获取当前区块时间戳（同block.timestamp）**
+
+返回：时间戳
+
+```python
+time.time() int
+```
+
+
+
+**一年的时间（365天），365 * 24 * 60 * 60**
+
+```python
+time.Year
+```
+
+
+
+**一个月的时间（30天），30 * 24 * 60 * 60**
+
+```python
+time.Month
+```
+
+
+
+**一个小时，60 * 60**
+
+```python
+time.Hour
+```
+
+
+
+**一周的时间，7 * 24 * 60 * 60**
+
+```python
+time.Week
+```
+
+
+
+**一天的时间，24 * 60 * 60**
+
+```python
+time.Day
+```
+
+
+
+**一分钟的时间，60**
+
+```python
+time.Minute
+```
+
+
+
+**一秒钟的时间**
+
+```python
+time.Second
+```
+
+
+
+**从0000-01-01到某时间的天数，可用于计算日期差**
+
+```python
+time.ymd2ord(year=2018, month=1, day=1)
+```
+
+
+
+
+
 # 智能合约示例
 
 ### 1.代币
