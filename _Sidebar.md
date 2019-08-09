@@ -13,6 +13,7 @@
 ## 智能合约
 * [智能合约概述](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约概述)
 * [虚拟机](https://github.com/zvchain/zvchain/wiki/contract_zh#虚拟机)
+* [SDK](https://github.com/zvchain/zvchain/wiki/contract_zh#SDK)
 * [智能合约示例](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约示例)
 
 ## RPC API
@@ -35,6 +36,7 @@
 ## Contract
 * [SMART CONTRACT OVERVIEW](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-OVERVIEW)
 * [VIRTUAL MACHINE](https://github.com/zvchain/zvchain/wiki/contract_en#VIRTUAL-MACHINE)
+* [SDK](https://github.com/zvchain/zvchain/wiki/contract_en#SDK)
 * [SMART CONTRACT DEMOS](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-DEMOS)
 
 ## RPC API
