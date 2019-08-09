@@ -12,7 +12,7 @@
 
 ## 智能合约
 * [智能合约概述](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约概述)
-* [虚拟机](https://github.com/zvchain/zvchain/wiki/wiki/contract_zh#虚拟机)
+* [虚拟机](https://github.com/zvchain/zvchain/wiki/contract_zh#虚拟机)
 * [智能合约示例](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约示例)
 
 ## Wallet Operations
