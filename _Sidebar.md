@@ -15,6 +15,11 @@
 * [虚拟机](https://github.com/zvchain/zvchain/wiki/contract_zh#虚拟机)
 * [智能合约示例](https://github.com/zvchain/zvchain/wiki/contract_zh#智能合约示例)
 
+## RPC API
+* [概览](https://github.com/zvchain/zvchain/wiki/rpc_api_zh#概览)
+* [RPC服务](https://github.com/zvchain/zvchain/wiki/rpc_api_zh#RPC服务)
+* [本地钱包服务](https://github.com/zvchain/zvchain/wiki/rpc_api_zh#本地钱包服务)
+
 ## Wallet Operations
 * [The Basics](https://github.com/zvchain/zvchain/wiki/wallet_operation_en#The-Basics)
 * [Account](https://github.com/zvchain/zvchain/wiki/wallet_operation_en#Account)
@@ -31,3 +36,8 @@
 * [SMART CONTRACT OVERVIEW](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-OVERVIEW)
 * [VIRTUAL MACHINE](https://github.com/zvchain/zvchain/wiki/contract_en#VIRTUAL-MACHINE)
 * [SMART CONTRACT DEMOS](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-DEMOS)
+
+## RPC API
+* [OVERVIEW](https://github.com/zvchain/zvchain/wiki/rpc_api_en#OVERVIEW)
+* [RPC SERVICES](https://github.com/zvchain/zvchain/wiki/rpc_api_en#RPC-SERVICES)
+* [LOCAL WALLET SERVICE](https://github.com/zvchain/zvchain/wiki/rpc_api_en#LOCAL-WALLET-SERVICE)
