@@ -1,8 +1,8 @@
 
 
-![](/Users/dan/thirdparty/src/github.com/zvchain/zv_wiki/zvchain.wiki/media/logo.jpg)
+![](media/logo.jpg)
 
-	> One chain to connect all financial services
+> One chain to connect all financial services
 
 
 
