@@ -1,3 +1,40 @@
+# ZVchain公测接入文档
+
+欢迎使用基于VRF+BLS 的下一代公链ZVchain！
+
+请下载我们的矿工程序 `GZV`，以接入测试网。
+
+### 硬件及网络要求
+
+为保证使用体验，我们的建议硬件及网络配置如下：
+
+- CPU主频 ≧ 2.1GHz
+- 可用内存 ≧ 4G
+- 可用硬盘空间 ≧ 500G
+- 网络带宽 ≧ 50Mbps
+
+### GZV程序下载
+
+根据您使用的操作系统，下载对应的 `GZV` 程序：
+
+[Linux](http://developer.zvchain.io/zip/gzv_linux.zip)
+
+[macOS](http://developer.zvchain.io/zip/gzv_mac.zip)
+
+[Windows](http://developer.zvchain.io/zip/gzv_windows.zip)
+
+下载完成后，请将得到的压缩包解压到本地任意位置。
+
+请记住该文件夹（`gzv_linux` / `gzv_mac`/`gzv_windows`）的路径，后续操作将需要访问该路径。
+
+
+> **如果想要使用钱包功能，请跳转：**[ZV 钱包用户手册](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh)
+
+> **如果想要成为矿工，请跳转：**[ZV 矿工手册](https://github.com/zvchain/zvchain/wiki/miner_operation_zh)
+
+
+
+# 目录
 * [钱包操作](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh)
     * [基本操作](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh#基本操作)
     * [账户操作](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh#账户操作)

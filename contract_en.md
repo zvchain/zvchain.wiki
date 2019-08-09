@@ -1,4 +1,4 @@
-# SMART CONTRACT OVERVIEW
+# Smart Contract Overview
 
 ### 1.Account
 
@@ -37,7 +37,7 @@ The contract address is calculated from the contract creator's address and the n
 
 
 
-# VIRTUAL MACHINE
+# Virtual Machine
 
 ### 1.Differences from Standard Python
 
@@ -464,7 +464,7 @@ time.ymd2ord(year=2018, month=1, day=1)
 
 
 
-# SMART CONTRACT DEMOS
+# Smart Contract Demos
 
 ### 1.Token
 
