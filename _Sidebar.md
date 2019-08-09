@@ -34,12 +34,12 @@
 * [FAQ](https://github.com/zvchain/zvchain/wiki/miner_operation_en#FAQ)
 
 ## Contract
-* [SMART CONTRACT OVERVIEW](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-OVERVIEW)
-* [VIRTUAL MACHINE](https://github.com/zvchain/zvchain/wiki/contract_en#VIRTUAL-MACHINE)
+* [Smart Contract Overview](https://github.com/zvchain/zvchain/wiki/contract_en#Smart-Contract-Overview)
+* [Virtual Machine](https://github.com/zvchain/zvchain/wiki/contract_en#Virtual-Machine)
 * [SDK](https://github.com/zvchain/zvchain/wiki/contract_en#SDK)
-* [SMART CONTRACT DEMOS](https://github.com/zvchain/zvchain/wiki/contract_en#SMART-CONTRACT-DEMOS)
+* [Smart Contract Demos](https://github.com/zvchain/zvchain/wiki/contract_en#Smart-Contract-Demos)
 
 ## RPC API
-* [OVERVIEW](https://github.com/zvchain/zvchain/wiki/rpc_api_en#OVERVIEW)
-* [RPC SERVICES](https://github.com/zvchain/zvchain/wiki/rpc_api_en#RPC-SERVICES)
-* [LOCAL WALLET SERVICE](https://github.com/zvchain/zvchain/wiki/rpc_api_en#LOCAL-WALLET-SERVICE)
+* [Overview](https://github.com/zvchain/zvchain/wiki/rpc_api_en#Overview)
+* [RPC Services](https://github.com/zvchain/zvchain/wiki/rpc_api_en#RPC-Services)
+* [Local Wallet Service](https://github.com/zvchain/zvchain/wiki/rpc_api_en#Local-Wallet-Service)
