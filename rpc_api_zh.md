@@ -148,7 +148,7 @@ body 格式如下：
 "Value":5.5,
 "Gas":100,
 "GasPrice":100,
-"TxType":0
+"TxType":0,
 "Nonce":1,
 "Data":"",
 "Sign":"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400"
@@ -156,7 +156,7 @@ body 格式如下：
 ```
 
 ```
-{\"target\":\"0xed890e78fc5d07e85e66b7926d8370c095570abb5259e346438abd3ea7a56a8a\",\"value\":1000000000,\"gas\":100,\"gasprice\":100,\"tx_type\":0,\"nonce\":2,\"data\":\"\",\"sign\":\"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400\"}
+"{\"target\":\"0xed890e78fc5d07e85e66b7926d8370c095570abb5259e346438abd3ea7a56a8a\",\"value\":1000000000,\"gas\":100,\"gasprice\":100,\"tx_type\":0,\"nonce\":2,\"data\":\"\",\"sign\":\"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400\"}"
 ```
 
 `target`： 收款地址；
@@ -211,9 +211,9 @@ body 格式如下：
 "Value":5.5,
 "Gas":100,
 "GasPrice":100,
-"TxType":1
+"TxType":1,
 "Nonce":1,
-"Data":"{code:"contract code",contract_name:"contract name"}"
+"Data":"{code:'contract code',contract_name:'contract name'}"
 "Sign":"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400"
 }
 ```
@@ -221,7 +221,7 @@ body 格式如下：
 部署合约其实是一中特殊的转账交易，`target` 为 0，`txType` 为 1，`data` 为合约内容，合约内容中 `code` 为合约代码，`contract_name` 为合约名字
 
 ```json
-{\"target\":\"0\",\"value\":1000000000,\"gas\":500000,\"gasprice\":1,\"tx_type\":1,\"nonce\":2,\"data\":\"{\\\"code\\\":\\\"test contract code\\\\n\\\",\\\"contract_name\\\":\\\"test contract name\\\"}\",\"sign\":\"0x6e6bf40f098b2fdea71a26d7037875cd2a6f5f30644d272d6be033f7bb5c72c2764ce4e01fdb16d4c0bff73f2b57c97b0bad5376cc9169059d6eeba61ec6245100\"}
+"{\"target\":\"0\",\"value\":1000000000,\"gas\":500000,\"gasprice\":1,\"tx_type\":1,\"nonce\":2,\"data\":\"{\\\"code\\\":\\\"test contract code\\\\n\\\",\\\"contract_name\\\":\\\"test contract name\\\"}\",\"sign\":\"0x6e6bf40f098b2fdea71a26d7037875cd2a6f5f30644d272d6be033f7bb5c72c2764ce4e01fdb16d4c0bff73f2b57c97b0bad5376cc9169059d6eeba61ec6245100\"}"
 ```
 
 返回值：`data` 中的 `Contract Address` 即为合约地址
