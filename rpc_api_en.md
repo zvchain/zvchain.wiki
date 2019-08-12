@@ -202,7 +202,7 @@ Parameter: the json string of the transaction;
 "GasPrice":100,
 "TxType":1,
 "Nonce":1,
-"Data":"{code:'contract code',contract_name:'contract name'}"
+"Data":"{code:'contract code',contract_name:'contract name'}",
 "Sign":"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400"
 }
 ```
