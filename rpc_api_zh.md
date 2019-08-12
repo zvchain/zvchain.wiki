@@ -150,13 +150,13 @@ body 格式如下：
 "GasPrice":100,
 "TxType":0
 "Nonce":1,
-"Data":""
+"Data":"",
 "Sign":"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400"
-}"
+}
 ```
 
-```json
-{\"target\":\"0xed890e78fc5d07e85e66b7926d8370c095570abb5259e346438abd3ea7a56a8a\",\"value\":1000000000,\"gas\":100,\"gasprice\":100,\"tx_type\":0,\"nonce\":2,\"data\":\"\",\"sign\":\"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400\"}"
+```
+{\"target\":\"0xed890e78fc5d07e85e66b7926d8370c095570abb5259e346438abd3ea7a56a8a\",\"value\":1000000000,\"gas\":100,\"gasprice\":100,\"tx_type\":0,\"nonce\":2,\"data\":\"\",\"sign\":\"0xbe21483869c6a0ea1a5d316e149e2741d74c27212fe165603b3abb383e1f07d36efc9e08a5a1848bff00577498cc5ea7ae08ac07b96e913de95f2170420f36a400\"}
 ```
 
 `target`： 收款地址；
@@ -265,7 +265,7 @@ gzv console -r <rpcport>
 
 Body：
 
-```json
+```
 {
 	"method": "GZVWallet_signData",//方法名，固定
 	"params": //参数列表
