@@ -17,11 +17,7 @@
 
 根据您使用的操作系统，下载对应的 `GZV` 程序：
 
-[Linux](http://developer.zvchain.io/zip/gzv_linux.zip)
-
-[macOS](http://developer.zvchain.io/zip/gzv_mac.zip)
-
-[Windows](http://developer.zvchain.io/zip/gzv_windows.zip)
+[点此下载](https://github.com/zvchain/zvchain/releases/latest)
 
 下载完成后，请将得到的压缩包解压到本地任意位置。
 
