@@ -114,10 +114,10 @@ All the following commands should be executed in the  `GZV` program, which can b
 
 ### 1. Check the Status of a Transaction
 
-You can check the executing status of the following actions with the  `tx` command.
+You can check the executing status of the following actions with the  `receipt` command.
 
 ```
-tx -hash TRANSACTION HASH -executed
+receipt -hash TRANSACTION HASH
 ```
 
 ![sc0](media/minerop/sc0.jpg)
@@ -125,7 +125,6 @@ tx -hash TRANSACTION HASH -executed
 Command Parameters:
 
 - `-hash`: the HASH of the transaction to look up;
-- `-executed`: get the status of executed transactions;
 
 Result Description:
 

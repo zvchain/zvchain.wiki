@@ -126,10 +126,10 @@ cd /xx/xxx/gzv_mac
 
 ### 1. 查看交易是否已成功执行
 
-在进行以下每一步操作后，您可以使用 `tx` 命令查看每一步操作的执行情况。
+在进行以下每一步操作后，您可以使用 `receipt` 命令查看每一步操作的执行情况。
 
 ```
-tx -hash 交易哈希 -executed
+receipt -hash 交易哈希
 ```
 
 ![sc0](media/minerop/sc0.jpg)
@@ -137,7 +137,6 @@ tx -hash 交易哈希 -executed
 命令参数：
 
 - `-hash`: 所查询交易的交易哈希值；
-- `-executed`: 获取已执行交易的详情;
 
 返回说明：
 
