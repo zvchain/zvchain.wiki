@@ -147,7 +147,7 @@ receipt -hash 交易哈希
 您需要使用 `stakeadd` 命令，完成 ZV 质押，以加入挖矿。
 
 ```
-stakeadd -type 矿工类型 -stake 质押金额 -gaslimit 5000
+stakeadd -type 矿工类型 -value 质押金额 -gaslimit 5000
 ```
 
 ![src1](media/minerop/src1.jpg)
@@ -157,7 +157,7 @@ stakeadd -type 矿工类型 -stake 质押金额 -gaslimit 5000
 - `-gaslimit`: GAS 设置，默认3000;
 - `-gasprice`: GAS 价格，默认500RA，必须带单位RA, kRA, mRA, ZVC，单位不区分大小写;
 - `-type`: 申请类型，0=验证节点，1=提案节点，默认0；
-- `-stake`: 质押金额，默认500ZVC，不可带单位，必须是ZVC；
+- `-value`: 质押金额，默认500ZVC，不可带单位，必须是ZVC；
 - `-target` : 被质押的矿工地址，默认为unlock矿工地址；
 
 

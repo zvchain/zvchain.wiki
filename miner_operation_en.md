@@ -135,7 +135,7 @@ Result Description:
 You need to use the `stakeadd` command to complete the ZV pledge to join the mining.
 
 ```
-stakeadd -type miner type -stake Quality -gaslimit 5000
+stakeadd -type miner type -value Quality -gaslimit 5000
 ```
 
 ![src1](media/minerop/src1.jpg)
