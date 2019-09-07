@@ -29,7 +29,7 @@ gzv miner [<选项 参数>]
 | `--natport`        | 指定nat服务器的port，以便连接其他的节点，当指定`--test`时，会忽略该参数<br/><font color=green>*例：`--natport 3300`*</font> |
 | `--test`           | 指定是否为测试模式,该模式下不连接任何在运行的网络，需要配合`--seed`参数使用，连入`--seed`参数指定的ip。当指定该参数时，会忽略`--nat`和`--natport`参数<br><font color=green>*例：`--test`*</font> |
 | `--super`          | 需要结合`--test`和`--seed`参数使用，当指定该参数，会对外暴露`1122`端口，其他的节点会通过该端口连到本节点，默认为 `false`。<br><font color=green>*例：`--super`*</font> |
-| `--seed`           | 网络初始化时连接的节点ip，当指定该参数时，需要配合`--test`参数使用。当指定的`--nat`和`--natport`时，会自动忽略该参数。<br><font color=green>*例：`--seed 127.0.0.1`*</font> |
+| `--seed`           | 网络初始化时连接的节点ip，当指定该参数时，需要配合`--test`参数使用。<br><font color=green>*例：`--seed 127.0.0.1`*</font> |
 
 
 
