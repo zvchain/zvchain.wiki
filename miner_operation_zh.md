@@ -1,5 +1,7 @@
 # 准备工作
 
+[查看gzv挖矿程序参数详解](https://github.com/zvchain/zvchain/wiki/miner_params_and_config_zh#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%8F%82%E6%95%B0%E8%AF%A6%E8%A7%A3)
+
 ### 1. 启动钱包程序
 
 将 `GZV` 程序包下载到本地并解压后，您将得到一个 `gzv_***` 文件夹，根据平台不同，文件夹名略有差异，mac版包含如下图所示五个文件：
