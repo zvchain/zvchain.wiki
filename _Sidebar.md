@@ -5,6 +5,7 @@
 * [查看链信息](https://github.com/zvchain/zvchain/wiki/wallet_operation_zh#查看链信息)
 
 ## 矿工操作
+* [参数详解](https://github.com/zvchain/zvchain/wiki/miner_params_and_config_zh#miner启动参数详解)
 * [准备工作](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#准备工作)
 * [成为矿工](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#成为矿工)
 * [矿工操作](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#矿工操作)
