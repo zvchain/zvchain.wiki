@@ -1,6 +1,6 @@
 # 准备工作
 
-[查看gzv挖矿程序参数详解](https://github.com/zvchain/zvchain/wiki/miner_params_and_config_zh#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%8F%82%E6%95%B0%E8%AF%A6%E8%A7%A3)
+[查看gzv挖矿程序参数详解](https://github.com/zvchain/zvchain/wiki/miner_params_and_config_zh#miner启动参数详解)
 
 ### 1. 启动钱包程序
 
