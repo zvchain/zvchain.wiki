@@ -40,26 +40,25 @@ body 格式如下：
 ```
 
 
+## JSON-RPC methods
 
-## <span id="top">JSON-RPC methods</span>
-
-- [Gzv_tx](#tx)
-- [Gzv_nonce](#nonce)
-- [Gzv_txReceipt](#txReceipt)
-- [Gzv_balance](#balance)
-- [Gzv_groupHeight](#groupHeight)
-- [Gzv_getBlockByHeight](#getBlockByHeight)
-- [Gzv_getBlockByHash](#getBlockByHash)
-- [Gzv_getTxsByBlockHeight](#getTxsByBlockHeight)
-- [Gzv_getTxsByBlockHash](#getTxsByBlockHash)
-- [Gzv_minerPoolInfo](#minerPoolInfo)
-- [Gzv_minerInfo](#minerInfo)
-- [Gzv_transDetail](#transDetail)
-- [Gzv_queryAccountData](#queryAccountData)
-
+- [Gzv_tx](#gzv_tx-)
+- [Gzv_nonce](#gzv_nonce-)
+- [Gzv_txReceipt](#gzv_txreceipt-)
+- [Gzv_balance](#gzv_balance-)
+- [Gzv_groupHeight](#gzv_groupheight-)
+- [Gzv_getBlockByHeight](#gzv_getblockbyheight-)
+- [Gzv_getBlockByHash](#gzv_getblockbyhash-)
+- [Gzv_getTxsByBlockHeight](#gzv_gettxsbyblockheight-)
+- [Gzv_getTxsByBlockHash](#gzv_gettxsbyblockhash-)
+- [Gzv_minerPoolInfo](#gzv_minerpoolinfo-)
+- [Gzv_minerInfo](#gzv_minerinfo-)
+- [Gzv_transDetail](#gzv_transdetail-)
+- [Gzv_queryAccountData](#gzv_queryaccountdata-)
 
 
-### <span id="tx">Gzv_tx </span> [⇧](#top)
+
+### Gzv_tx [⇧](#json-rpc-methods)
 
 发送交易
 
@@ -146,7 +145,7 @@ print(response.json())
 
 
 
-### <span id="nonce">Gzv_nonce</span> [⇧](#top)
+### Gzv_nonce [⇧](#json-rpc-methods)
 
 获取指定账户的nonce
 
@@ -200,7 +199,7 @@ print(response.json())
 
 
 
-### <span id="txReceipt">Gzv_txReceipt [⇧](#top)</span>
+### Gzv_txReceipt [⇧](#json-rpc-methods)
 
 查询交易回执
 
@@ -308,7 +307,7 @@ RSParseFail= 7							// 解析错误
 
 
 
-### <span id="balance">Gzv_balance [⇧](#top)</span>
+### Gzv_balance [⇧](#json-rpc-methods)
 
 获取指定账户的余额
 
@@ -360,7 +359,7 @@ print(response.json())
 }
 ```
 
-### <span id="blockHeight">Gzv_blockHeight [⇧](#top)</span>
+### Gzv_blockHeight [⇧](#json-rpc-methods)
 
 获取节点当前同步块高
 
@@ -410,7 +409,7 @@ print(response.json())
 }
 ```
 
-### <span id="groupHeight">Gzv_groupHeight [⇧](#top)</span>
+### Gzv_groupHeight [⇧](#json-rpc-methods)
 
 获取节点当前同步组高
 
@@ -460,7 +459,7 @@ print(response.json())
 }
 ```
 
-### <span id="getBlockByHeight">Gzv_getBlockByHeight [⇧](#top)</span>
+### Gzv_getBlockByHeight [⇧](#json-rpc-methods)
 
 获取指定块高查询块信息
 
@@ -544,9 +543,10 @@ print(response.json())
         "random": "0x08fe8d72bfddd1a52173671c3a0c95e8c93564e694723a48fd0004046866d61400"
     }
 }
+
 ```
 
-### <span id="getBlockByHash">Gzv_getBlockByHash [⇧](#top)</span>
+### Gzv_getBlockByHash [⇧](#json-rpc-methods)
 
 获取指定账户的余额
 
@@ -631,7 +631,7 @@ print(response.json())
 }
 ```
 
-### <span id="getTxsByBlockHash">Gzv_getTxsByBlockHash [⇧](#top)</span>
+### Gzv_getTxsByBlockHash [⇧](#json-rpc-methods)
 
 获取指定块的所有交易Hash
 
@@ -683,9 +683,10 @@ print(response.json())
       "0x211e7a402a18f71bf77397db651f03b9094037de2769dce3567c991878723e4d"
     ]
 }
+
 ```
 
-### <span id="getTxsByBlockHeight">Gzv_getTxsByBlockHeight [⇧](#top)</span>
+### Gzv_getTxsByBlockHeight [⇧](#json-rpc-methods)
 
 获取指定块的所有交易Hash
 
@@ -739,7 +740,7 @@ print(response.json())
 }
 ```
 
-### <span id="minerPoolInfo">Gzv_minerPoolInfo [⇧](#top)</span>
+### Gzv_minerPoolInfo [⇧](#json-rpc-methods)
 
 查询某高度的矿工信息
 
@@ -802,9 +803,10 @@ print(response.json())
         "valid_tickets": 8
     }
 }
+
 ```
 
-### <span id="minerInfo">Gzv_minerInfo</span> [⇧](#top)
+### Gzv_minerInfo [⇧](#json-rpc-methods)
 
 获取当前矿工质押信息
 
@@ -819,6 +821,7 @@ print(response.json())
 "params": [
         "zvb5f5758ba45ca7db85ad405d241641da867384a3eefeb80973d3ddc51e176acf", ""
  ]
+
 ```
 
 #### Returns
@@ -915,7 +918,7 @@ print(response.json())
 }
 ```
 
-### <span id="transDetail">Gzv_transDetail</span> [⇧](#top)
+### Gzv_transDetail [⇧](#json-rpc-methods)
 
 根据交易hash查询交易详情
 
@@ -990,7 +993,7 @@ print(response.json())
 
 ```
 
-### <span id="queryAccountData">Gzv_queryAccountData [⇧](#top)</span>
+### Gzv_queryAccountData [⇧](#json-rpc-methods)
 
 获取合约存储区的数据
 
