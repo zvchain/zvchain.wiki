@@ -135,82 +135,70 @@ class Foo(object):
 
 
 
-### 6.ERC20
+### 6.Token
 
 ```python
-from clib.zv_runtime.address_zv import Address
-from lib.base.event import Event
-from lib.base.utils_zv import *
-
-
-class TokenERC20(object):
+TransferEvent = Event("transfer")
+ApproveEvent = Event("approve")
+TransferFromEvent = Event("transfer_from")
+BurnEvent = Event("burn")
+class Token(object):
     def __init__(self):
-        self.name = ""
-        self.symbol = ""
-        self.totalSupply = 0
-
-        self.balanceOf = {}
-        self.allowance = {}
+        self.name = 'Zv Token'
+        self.symbol = "ZV"
+        self.decimal = 3
+        self.totalSupply = 100000
+        self.balanceOf = zdict()
+        self.allowance = zdict()
+        self.balanceOf[msg.sender] = self.totalSupply
 
     def _transfer(self, _from, _to, _value):
         if _to not in self.balanceOf:
             self.balanceOf[_to] = 0
         if _from not in self.balanceOf:
             self.balanceOf[_from] = 0
-        # whether the receiving address is legal
-        require(Address(_to).invalid())
-        # whether the account balance meets the transfer amount
-        require(self.balanceOf[_from] >= _value)
-        # whether the trasfer value is legal
-        require(_value > 0)
-        # transfer
+        # Whether the account balance meets the transfer amount
+        if self.balanceOf[_from] < _value:
+            raise Exception('the account balance is less than the transfer amount')
+        # Check if the transfer amount is legal
+        if _value <= 0:
+            raise Exception('the transfer amount must be greater than or equal to 0')
+        # Transfer
         self.balanceOf[_from] -= _value
         self.balanceOf[_to] += _value
-        Event.emit("Transfer", _from, _to, _value)
 
+    @register.public(str, int)
     def transfer(self, _to, _value):
         self._transfer(msg.sender, _to, _value)
+        TransferEvent.emit(msg.sender, _to, _value)
 
+    @register.public(str, int)
+    def approve(self, _spender, _value):
+        if _value <= 0:
+            raise Exception('the amount of authorization must be greater than or equal to 0')
+        if msg.sender not in self.allowance:
+            self.allowance[msg.sender] = zdict()
+        self.allowance[msg.sender][_spender] = 0    
+        self.allowance[msg.sender][_spender] = _value
+        ApproveEvent.emit(msg.sender, _spender, _value)
+
+    @register.public(str, str, int)
     def transfer_from(self, _from, _to, _value):
-        require(_value <= self.allowance[_from][msg.sender])
+        if _value > self.allowance[_from][msg.sender]:
+            raise Exception('exceed authorized transfer limit')
         self.allowance[_from][msg.sender] -= _value
         self._transfer(_from, _to, _value)
-        return True
+        TransferFromEvent.emit(msg.sender, _from, _to, _value)
 
-    def approve(self, _spender, _value):
-        if msg.sender not in self.allowance:
-            self.allowance[msg.sender] = {}
-        self.allowance[msg.sender][_spender] = _value
-        Event.emit("Approval", msg.sender, _spender, _value)
-        return True
-
-    def approveAndCall(self, _spender, _value, _extraData):
-        spender = Address(_spender)
-        if self.approve(_spender, _value):
-            spender.call("receive_approval", msg.sender, _value, this, _extraData)
-            return True
-        else:
-            return False
-
+    @register.public(int)
     def burn(self, _value):
-        # check balance
-        require(self.balanceOf[msg.sender] >= _value)
+        if _value <= 0:
+            raise Exception('the burn amount must be greater than or equal to 0')
+        if self.balanceOf[msg.sender] < _value:
+            raise Exception('insufficient account balance')
         self.balanceOf[msg.sender] -= _value
         self.totalSupply -= _value
-        Event.emit("Burn", msg.sender, _value)
-        return True
-
-    def burnFrom(self, _from, _value):
-        # if _from not in self.balanceOf:
-        #     self.balanceOf[_from] = 0
-        # check balance
-        require(self.balanceOf[_from] >= _value)
-        require(_value <= self.allowance[_from][msg.sender])
-        self.balanceOf[_from] -= _value
-        self.allowance[_from][msg.sender] -= _value
-        self.totalSupply -= _value
-        Event.emit("Burn", _from, _value)
-        return True
+        BurnEvent.emit(msg.sender, _value)
 ```
 
 
@@ -469,131 +457,67 @@ time.ymd2ord(year=2018, month=1, day=1)
 ### 1.Token
 
 ```python
-from lib.base.utils_zv import *
-from lib.base.event import Event
-from lib.erc20.token_erc20_zv import TokenERC20
-
-# def tokenRecipient(_sender, _value, _tokenContract, _extraData):
-#     require(_tokenContract == tokenContract);
-#     require(tokenContract.transferFrom(_sender, address(this), 1));
-#     uint256 payloadSize;
-#     uint256 payload;
-#     assembly
-#     {
-#     payloadSize: = mload(_extraData)
-#     payload: = mload(add(_extraData, 0x20))
-#     }
-#     payload = payload >> 8 * (32 - payloadSize);
-#     info[sender] = payload;
-
-#
-#
-
-
-class BalanceDict():
+TransferEvent = Event("transfer")
+ApproveEvent = Event("approve")
+TransferFromEvent = Event("transfer_from")
+BurnEvent = Event("burn")
+class Token(object):
     def __init__(self):
-        self.data = {}
-
-    def __getitem__(self, item):
-        if item not in self.data:
-            self.data[item] = 0
-        return self.data[item]
-
-    def __setitem__(self, key, value):
-        self.data[key] = value
-
-    def __delitem__(self, key):
-        del self.data[key]
-
-class MyAdvancedToken(TokenERC20):
-
-    def __init__(self):
-        super(MyAdvancedToken, self).__init__()
-
-        self.sell_price = 100
-        #Storage.register("sell_price")
-        self.buy_price = 100
-
-        self.frozenAccount = {}
-        self.owner = ""
-
-        self.sell_price = 100
-        self.buy_price = 100
-        self.name = "ZV"
-        self.symbol = "%"
-        self.totalSupply = 1000000
+        self.name = 'Zv Token'
+        self.symbol = "ZV"
+        self.decimal = 3
+        self.totalSupply = 100000
+        self.balanceOf = zdict()
+        self.allowance = zdict()
         self.balanceOf[msg.sender] = self.totalSupply
-        self.owner = msg.sender
 
-    def apply(self):
-        pass
+    def _transfer(self, _from, _to, _value):
+        if _to not in self.balanceOf:
+            self.balanceOf[_to] = 0
+        if _from not in self.balanceOf:
+            self.balanceOf[_from] = 0
+        # Whether the account balance meets the transfer amount
+        if self.balanceOf[_from] < _value:
+            raise Exception('the account balance is less than the transfer amount')
+        # Check if the transfer amount is legal
+        if _value <= 0:
+            raise Exception('the transfer amount must be greater than or equal to 0')
+        # Transfer
+        self.balanceOf[_from] -= _value
+        self.balanceOf[_to] += _value
 
-    # @property
-    # def sell_price(self):
-    #     self._sell_price = Storage.get("sell_price")
-    #     return self._sell_price
-    #
-    # @sell_price.setter
-    # def sell_price(self, value):
-    #     self._sell_price = value
-    #     Storage.put("sell_price", self._sell_price)
-    #
-    # @sell_price.deleter
-    # def sell_price(self):
-    #     Storage.delete("sell_price")
-    #     self._sell_price = 0
+    @register.public(str, int)
+    def transfer(self, _to, _value):
+        self._transfer(msg.sender, _to, _value)
+        TransferEvent.emit(msg.sender, _to, _value)
 
-    # def _transfer(self, _from, _to, _value):
-    #     require(_to.invalid)
-    #     if _from not in self.balanceOf:
-    #         self.balanceOf[_from] = 0
-    #     require(self.balanceOf[_from] >= _value)
-    #     require(_value > 0)
-    #     # require((_from not in self.frozenAccount) or (not self.frozenAccount[_from]))
-    #     # require((_to not in self.frozenAccount) or (not self.frozenAccount[_to]))
-    #     self.balanceOf[_from] -= _value
-    #     if _to not in self.balanceOf:
-    #         self.balanceOf[_to] = 0
-    #     self.balanceOf[_to] += _value
-    #     Event.emit("Transfer", _from, _to, _value)
+    @register.public(str, int)
+    def approve(self, _spender, _value):
+        if _value <= 0:
+            raise Exception('the amount of authorization must be greater than or equal to 0')
+        if msg.sender not in self.allowance:
+            self.allowance[msg.sender] = zdict()
+        self.allowance[msg.sender][_spender] = 0    
+        self.allowance[msg.sender][_spender] = _value
+        ApproveEvent.emit(msg.sender, _spender, _value)
 
-    def mint_token(self, target, minted_amount):
-        check_owner()
-        if target not in self.balanceOf:
-            self.balanceOf[target] = 0
-        self.balanceOf[target] += minted_amount
-        self.totalSupply += minted_amount
-        Event.emit("Transfer", 0, this, minted_amount)
-        Event.emit("Transfer", this, target, minted_amount)
+    @register.public(str, str, int)
+    def transfer_from(self, _from, _to, _value):
+        if _value > self.allowance[_from][msg.sender]:
+            raise Exception('exceed authorized transfer limit')
+        self.allowance[_from][msg.sender] -= _value
+        self._transfer(_from, _to, _value)
+        TransferFromEvent.emit(msg.sender, _from, _to, _value)
 
-    def freeze_account(self, target, freeze):
-        check_owner()
-        self.frozenAccount[target] = freeze
-        Event.emit("FrozenFunds", target, freeze)
-
-    def set_prices(self, new_sell_price, new_buy_price):
-        check_owner()
-        self.sell_price = new_sell_price
-        self.buy_price = new_buy_price
-
-    def buy(self):
-        # the deduction has been completed before the call
-        amount = msg.value / self.buy_price
-        self._transfer(this, msg.sender, amount)
-
-    def sell(self, amount):
-        require(this.balance() >= amount * self.sell_price)
-        self._transfer(msg.sender, this, amount)
-        msg.sender.transfer(amount * self.sell_price)
-
-    # def test(self):
-    #     print("test")
-
-
-
-# if __name__ == '__main__':
-#     a = compile("a = 1",mode="single", filename="s.py")
-#     print(a.co_code.decode("utf-8"))
+    @register.public(int)
+    def burn(self, _value):
+        if _value <= 0:
+            raise Exception('the burn amount must be greater than or equal to 0')
+        if self.balanceOf[msg.sender] < _value:
+            raise Exception('insufficient account balance')
+        self.balanceOf[msg.sender] -= _value
+        self.totalSupply -= _value
+        BurnEvent.emit(msg.sender, _value)
 ```
 
 
