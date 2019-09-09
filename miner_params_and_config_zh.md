@@ -18,7 +18,7 @@ gzv miner [<选项 参数>]
 | `-k`, `--keystore` | 指定keystore文件，默认值为当前目录下名为 `keystore`的 文件夹<br><font color=green>*例：`--keystore keystore_new`*</font> |
 | `--rpc`            | 选择rpc开放等级。共四个等级：`0`，`1`，`2`，`3`。高等级的向下兼容低等级的方法<br>`0`：默认值，默认只有本机可以访问，一般用来查看本机矿工挖矿程序运行状态<br>`1`：开放一般性的rpc服务，若要对外提供rpc服务，建议为该选项<br>`2`：针对区块链浏览器添加一些浏览器常用的方法<br>`3`：开发者等级，包含一些开发者常用的api<br><font color=green>*例：`--rpc 1`*</font> |
 | `-o`, `--host`     | 挖矿监控/rpc服务host。默认值为`127.0.0.1`，当作为一个普通的矿工时保持该默认值即可。当需要提供rpc服务时需要手动指定为 `0.0.0.0`，并需要配合--rpc参数指定rpc开放等级<br><font color=green>*例：`--host 0.0.0.0`*</font> |
-| `-p`, `--port`     | 挖矿监控/rpc服务port，默认值为 `8101`<br><font color=green>*例：`--port 8102`*</font> |
+| `-p`, `--port`     | 挖矿监控/rpc服务port，默认值为 `8101`，若要在一台机器开启多个节点须手动指定该选项以避免端口冲突<br><font color=green>*例：`--port 8102`*</font> |
 | `--cors`           | 跨域访问设置，默认值为`“”`，不允许访问，设置值为 `all` 则允许跨域访问<br><font color=green>*例：`--cors all`*</font> |
 | `--privatekey`     | 可以直接输入私钥来启动挖矿程序而不需要keystore<br><font color=green>*例：`--privatekey 0xa665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3`*</font> |
 | `--password`       | keystore 文件的解密密码，默认值为`Zvc123`，如果指定 `--privatekey` 参数则可以忽略该参数<br><font color=green>*例：`--password ILoveZvc666!`*</font> |
