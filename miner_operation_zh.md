@@ -254,8 +254,6 @@ groupcheck -addr 矿工地址
 
 # 常见问题答疑
 
-ZVChain 测试网挖矿完整教程地址:https://developer.zvchain.io/#/miner
-
 ZVChain 区块链浏览器地址:https://explorer.zvchain.io/#/
 
 ### Q. ZVChain 挖矿需要怎样的配置要求?是 GPU 或 CPU 挖矿吗?
