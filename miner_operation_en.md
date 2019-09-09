@@ -243,9 +243,7 @@ Command Parameters:
 
 # **FAQ**
 
-ZVChain explore：[https://explorer.zvchain.io/#/](#/)
-
-ZVChain mining guide：[https://developer.zvchain.io/#/miner](#/miner)
+ZVChain explorer：[https://explorer.zvchain.io/#/](#/)
 
 ### Q：What are the configuration requirements for ZVChain mining? Is it GPU or CPU mining?
 
