@@ -67,9 +67,9 @@ body 格式如下：
 1. ` Object ` -transaction交易体，json格式
    - `source`: 发送交易源地址
    - `target`: 接收地址
-   - `value`:发送的金额, Ra单位的数量
-   - `gaslimit`: 该交易可消耗gas
-   - `gas_price`: gas价格
+   - `value`:发送的金额, 单位RA，各单位间换算：10<sup>9</sup>RA=10<sup>6</sup>kRA=10<sup>3</sup>mRA=1ZVC
+   - `gas_limit`: 该交易可消耗gas的最大限制
+   - `gas_price`: gas价格，单位RA
    - `type`: 交易类型，普通交易为0
    - `nonce`: source 账户的nonce
    - `data`: 普通交易可不传该参数，参数类型为base64格式的字符串
@@ -229,13 +229,13 @@ print(response.json())
   - `tx_index`-交易在块中的索引
 - `Transaction`
   - `data`-交易data数据
-  - `value`-交易的转账数额
+  - `value`-交易的转账数额，单位ZVC
   - `nonce`-交易的nonce
   - `source`-发送交易源地址
   - `target`-交易接收地址
   - `type`-交易类型
   - `gas_limit`-交易可消耗gas
-  - `gas_price`-gas价格
+  - `gas_price`-gas价格，单位RA
   - `hash`-交易hash
   - `extra_data`-备注信息
 
@@ -275,6 +275,20 @@ RSTvmError= 4								// 执行合约失败
 RSGasNotEnoughError= 5			// gas不足
 RSNoCodeError= 6						// 请求地址无合约代码
 RSParseFail= 7							// 解析错误
+RSMinerStakeFrozen= 8 //矿工处于冻结状态不允许操作
+RSMinerStakeOverLimit= 9 //质押超过上限不允许增加质押
+RSMinerStakeLessThanReduce= 10 //减少质押数量大于用户质押数量
+RSMinerVerifyLowerStake= 11 //矿工正常状态下，验证节点质押数量减少到门槛500以下不允许操作
+RSMinerVerifyInGroup= 12 //矿工有有效验证组，不允许减少到门槛500以下
+RSMinerReduceHeightNotEnough= 13 //未达到可允许减少块高不允许减质押
+RSVoteNotInRound= 14 //当前周期已经投过票了
+RSMinerUnSupportOp= 15 //不支持的操作
+RSMinerNotFullStake= 16 //未满质押不允许申请成为守护节点
+RSMinerMaxApplyGuard= 17 //守护节点最大申请块高超过限制
+RSMinerChangeModeExpired= 18 //改守护节点模式时间已过，不允许操作
+RSMinerAbortHasPrepared= 19 //矿工状态已处于暂停挖矿状态
+RSMinerRefundHeightNotEnough= 20 //可允许退减少质押的币至账号的块高还未到，不允许操作
+RSMinerNotExists
 */
 {
     "jsonrpc":"2.0",
@@ -761,10 +775,10 @@ print(response.json())
 
 `Object`-矿工信息
 
-- `current_stake`-当前质押
+- `current_stake`-当前质押，单位ZVC
 - `full_stake`-满质押金额，仅矿池该值有效
 - `tickets`-被投票数
-- `identity`-身份
+- `identity`-身份，0正常矿工，1守护节点，2矿池节点，3失效矿池节点
 - `valid_tickets`-有效票数
 
 #### Example
@@ -831,20 +845,20 @@ print(response.json())
 - `overview`- 总览
   - `Array<Object>`
     - `Object`-详情
-      - `stake`-总质押金额
+      - `stake`-总质押金额，单位ZVC
       - `apply_height`-申请高度
       - `type`-申请类型
-      - `miner_status`-矿工状态
+      - `miner_status`-矿工状态,prepared停止挖矿状态,normal正常挖矿状态,frozen矿工账号冻结状态
       - `status_update_height`状态更新高度
       - `identity`-身份
       - `identity_update_height`-身份更新高度
 - `details`- 详情
   - `Map<string, Array<Object>>`-key值为质押人
     - Object`-详情
-      - `value`-质押金额
+      - `value`-质押金额，单位ZVC
       - `update_height`-质押更新高度
       - `m_type`-质押类型
-      - `stake_status`-质押状态
+      - `stake_status`-质押状态,normal正常的质押,frozen冻结的质押（减少的质押正常回退到账号内之前存储在此）,punish被惩罚的质押
       - `can_reduce_height`-可减少质押的块高
 
 #### Example
@@ -945,7 +959,7 @@ print(response.json())
 - `target`-交易接受者
 - `type`-交易类型
 - `gas_limit`-交易可用gas
-- `gas_price`-交易gas价格
+- `gas_price`-交易gas价格，单位RA
 - `hash`-交易hash
 - `extra_data`-交易附加内容
 
