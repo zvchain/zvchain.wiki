@@ -775,8 +775,8 @@ print(response.json())
 
 `Object`-矿工信息
 
-- `current_stake`-当前质押，单位ZVC
-- `full_stake`-满质押金额，仅矿池该值有效
+- `current_stake`-当前质押，单位RA
+- `full_stake`-满质押金额，单位RA，仅矿池该值有效
 - `tickets`-被投票数
 - `identity`-身份，0正常矿工，1守护节点，2矿池节点，3失效矿池节点
 - `valid_tickets`-有效票数
