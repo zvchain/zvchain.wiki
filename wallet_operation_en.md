@@ -109,23 +109,20 @@ Tips：
 Use the `connect` command to connect to a TestNet node:
 
 ```
-connect -host node1.zvchain.cn
+connect -host http://node1.zvchain.io:8101
 ```
 
-![connect](media/15471864169490/connect.jpg)
-
-> Node URL list：
+> 节点 URL 列表：
 >
-> node1.zvchain.io
+> http://node1.zvchain.io:8101
 >
-> node2.zvchain.io
+> http://node2.zvchain.io:8101
 >
-> node3.zvchain.io
+> http://node3.zvchain.io:8101
 >
-> node4.zvchain.io
+> http://node4.zvchain.io:8101
 >
-> node5.zvchain.io
-
+> http://node5.zvchain.io:8101
 #### Tips：
 
 - Please connect to a node before checking the balance, transferring tokens or viewing information of the blockchain;
