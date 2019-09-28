@@ -106,13 +106,19 @@ Tips：
 
 ### 1. Connect to a Node
 
-Use the `connect` command to connect to a TestNet node:
+Use the `connect` command to connect to a node:
 
 ```
 connect -host http://node1.zvchain.io:8101
 ```
-
-> 节点 URL 列表：
+> MainNet Node List：
+> https://api.jokechain.cc:8101
+>
+> https://api.ghostminer.in:8101
+>
+> https://api.firepool.pro:8101
+> 
+> TestNet Node List：
 >
 > http://node1.zvchain.io:8101
 >
