@@ -123,14 +123,20 @@ importkey -password xxxx -miner -privatekey %私钥信息%
 
 ### 1. 连接节点
 
-在终端中使用 `connect` 命令可以连接到测试网节点：
+在终端中使用 `connect` 命令可以连接到节点：
 
 ```
 connect -host http://node1.zvchain.io:8101
 ```
 
-> 节点 URL 列表：
+> 主网节点列表：
+> https://api.jokechain.cc:8101
 >
+> https://api.ghostminer.in:8101
+>
+> https://api.firepool.pro:8101
+
+> 测试网节点 URL 列表：
 > http://node1.zvchain.io:8101
 >
 > http://node2.zvchain.io:8101
