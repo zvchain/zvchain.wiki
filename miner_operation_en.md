@@ -45,20 +45,6 @@ exit
 
 ![exit](media/15471830377437/exit.jpg) 
 
-### 4. Apply for Test Tokens
-
-Please contact our operations specialists and submit your account address.
-Once we've received and verified your address, we'll send you 501ZVC for testing and miner pledge.
-You can use the ZVChain Explorer to check your balance.
-
-![brower](media/15471898748716/brower.jpg)
-
-You can also use the `balance` command to check your balance in terminal.
-
-Tips：
-
-- New accounts have 0 balance and therefore cannot be used to mine, please contact us for tokens first;
-
 
 
 # Becoming a Miner
