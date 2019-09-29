@@ -109,7 +109,7 @@ Tips：
 Use the `connect` command to connect to a node:
 
 ```
-connect -host http://node1.zvchain.io:8101
+connect -host https://api.jokechain.cc:8101 
 ```
 > MainNet Node List：
 > 

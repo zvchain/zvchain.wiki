@@ -126,7 +126,7 @@ importkey -password xxxx -miner -privatekey %私钥信息%
 在终端中使用 `connect` 命令可以连接到节点：
 
 ```
-connect -host http://node1.zvchain.io:8101
+connect -host https://api.jokechain.cc:8101 
 ```
 
 > 主网节点列表：
