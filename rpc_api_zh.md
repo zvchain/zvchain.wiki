@@ -10,6 +10,7 @@ ZVChain 对外提供 RPC 服务，用于查询链的相关信息，开发者可�
 
 ZVChain 提供如下域名，开发者可以任意选择一个域名进行访问：
 > 主网：
+> 
 > https://api.jokechain.cc:8101
 > 
 > https://api.ghostminer.in:8101
@@ -17,17 +18,15 @@ ZVChain 提供如下域名，开发者可以任意选择一个域名进行访问
 > https://api.firepool.pro:8101
 > 
 > 测试网：
-> node1.zvchain.io
+> http://node1.zvchain.io:8101
 >
-> node2.zvchain.io
+> http://node2.zvchain.io:8101
 >
-> node3.zvchain.io
+> http://node3.zvchain.io:8101
 >
-> node4.zvchain.io
+> http://node4.zvchain.io:8101
 >
-> node5.zvchain.io
->
-> 访问端口均为 8101
+> http://node5.zvchain.io:8101
 
 
 
