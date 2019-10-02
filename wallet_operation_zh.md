@@ -145,9 +145,6 @@ connect -host https://api.jokechain.cc:8101
 >
 > http://node3.zvchain.io:8101
 >
-> http://node4.zvchain.io:8101
->
-> http://node5.zvchain.io:8101
 
 #### Tips：
 
