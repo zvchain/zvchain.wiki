@@ -18,15 +18,13 @@ ZVChain 提供如下域名，开发者可以任意选择一个域名进行访问
 > https://api.firepool.pro:8101
 > 
 > 测试网：
+> 
 > http://node1.zvchain.io:8101
 >
 > http://node2.zvchain.io:8101
 >
 > http://node3.zvchain.io:8101
 >
-> http://node4.zvchain.io:8101
->
-> http://node5.zvchain.io:8101
 
 
 
