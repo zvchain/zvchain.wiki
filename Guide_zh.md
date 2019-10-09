@@ -17,8 +17,10 @@
 
 根据您使用的操作系统，下载对应的 `GZV` 程序：
 
-[主网点此下载](https://github.com/zvchain/zvchain/releases/latest)
-[测试网点此下载](https://github.com/zvchain/zvchain/releases/tag/v0.9.21 )
+> [主网点此下载](https://github.com/zvchain/zvchain/releases/latest)
+> 
+> 测试网点此下载](https://github.com/zvchain/zvchain/releases/tag/v0.9.21 )
+> 
 
 下载完成后，请将得到的压缩包解压到本地任意位置。
 
