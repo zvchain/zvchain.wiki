@@ -1,4 +1,4 @@
-# ZVChain TestNet Guide
+# ZVChain Guide
 
 Welcome to ZVChain, the next-gen public blockchain based on VRF+BLS.
 Please download our mining program `GZV` to connect to our TestNet.
