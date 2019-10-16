@@ -2,10 +2,12 @@
 
 [查看gzv挖矿程序参数详解](https://github.com/zvchain/zvchain/wiki/miner_params_and_config_zh#miner启动参数详解)
 
+### 特别说明：建议用户每个ip启动挖矿节点不要超过16个，否则会有通讯异常
+
 ### 1. 启动钱包程序
 
-将 `GZV` 程序包下载到本地并解压后，您将得到一个 `gzv_***` 文件夹，根据平台不同，文件夹名略有差异，mac版包含如下图所示五个文件：
-![folder](media/15471830377437/folder.jpg)
+将 `GZV` 程序包下载到本地并解压后，您将得到一个 `gzv_***` 文件夹，根据平台不同，文件夹名略有差异，解压后的文件包含gzv, miner.sh/miner.bat, wallet.sh/wallet.bat，测试网还包含配置文件genesis_group.info。
+
 运行终端（Terminal），并进入 `gzv_mac` 文件夹所在的目录：
 
 ```
