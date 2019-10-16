@@ -6,7 +6,7 @@
 
 ### 1. 启动钱包程序
 
-将 `GZV` 程序包下载到本地并解压后，您将得到一个 `gzv_***` 文件夹，根据平台不同，文件夹名略有差异，解压后的文件包含gzv, miner.sh/miner.bat, wallet.sh/wallet.bat，测试网还包含配置文件genesis_group.info。
+将 `GZV` 程序包下载到本地并解压后，您将得到一个 `gzv_***` 文件夹，根据平台不同，文件夹名略有差异，解压后的文件包含gzv, miner.sh/miner.bat, wallet.sh/wallet.bat，测试网还包含配置文件genesis_group.info，zv.ini。
 
 运行终端（Terminal），并进入 `gzv_mac` 文件夹所在的目录：
 
