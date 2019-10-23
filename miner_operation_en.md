@@ -293,8 +293,10 @@ For new miners, it will be recommend that they select as “verify miners” to 
 **A:** "The freezing problem is often due to staking(pledged) while “synchronization has not been completed". This will be judged as the network is not fully online and the amount to be frozen. To unfreeze it, follow the steps: 
 
 1. Wait for an hour and then “abort” to pause mining phase. 
+
    a. minerabort -type MINER TYPE
 2. “stake add” to reactivate the mining phase.
+
    a. stakeadd -type miner type -stake Quality -gaslimit 5000
 
 Note* Ensure the local data synchronization is completed before pausing the mining phase “abort” and “stake add”, otherwise the group network response will indicate frozen again for your account.
