@@ -109,15 +109,15 @@ Tips：
 Use the `connect` command to connect to a node:
 
 ```
-connect -host https://api.jokechain.cc:8101
+connect -host https://api.firepool.pro:8101
 ```
 > MainNet Node List：
 > 
-> https://api.jokechain.cc:8101
+> https://api.firepool.pro:8101
 >
 > https://api.ghostminer.in:8101
 >
-> https://api.firepool.pro:8101
+> https://api.jokechain.cc:8101
 > 
 > TestNet Node List：
 >
