@@ -130,12 +130,12 @@ connect -host https://api.jokechain.cc:8101
 ```
 
 > 主网节点列表：
+>
+> https://api.firepool.pro:8101
 > 
 > https://api.jokechain.cc:8101
 >
 > https://api.ghostminer.in:8101
->
-> https://api.firepool.pro:8101
 
 > 测试网节点 URL 列表：
 > 
