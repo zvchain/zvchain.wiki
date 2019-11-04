@@ -18,7 +18,7 @@ The `GZV` mining program is available for the following operating systems：
 
 > [MainNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.3)
 > 
-> [TestNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.2-beta )
+> [TestNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.3-beta )
 > 
 
 Once you finished downloading, please extract the package to a local directory.
