@@ -125,8 +125,7 @@ connect -host https://api.firepool.pro:8101
 >
 > http://node2.zvchain.io:8101
 >
-> http://node3.zvchain.io:8101
->
+
 #### Tips：
 
 - Please connect to a node before checking the balance, transferring tokens or viewing information of the blockchain;
