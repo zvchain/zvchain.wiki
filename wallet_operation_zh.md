@@ -143,8 +143,6 @@ connect -host https://api.firepool.pro:8101
 >
 > http://node2.zvchain.io:8101
 >
-> http://node3.zvchain.io:8101
->
 
 #### Tips：
 
