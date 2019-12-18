@@ -9,7 +9,7 @@
 * [准备工作](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#准备工作)
 * [成为矿工](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#成为矿工)
 * [矿工操作](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#矿工操作)
-* [矿工操作](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#主网自动更新程序使用说明)
+* [自动更新程序](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#主网自动更新程序使用说明)
 * [常见问题](https://github.com/zvchain/zvchain/wiki/miner_operation_zh#常见问题答疑)
 
 ## 智能合约
