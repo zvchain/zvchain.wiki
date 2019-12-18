@@ -16,7 +16,7 @@ For best experience, we recommend：
 
 The `GZV` mining program is available for the following operating systems：
 
-> [MainNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.5)
+> [MainNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.6)
 > 
 > [TestNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.5-beta1 )
 > 
