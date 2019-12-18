@@ -237,6 +237,21 @@ groupcheck -addr 矿工地址
 - joined_living_groups标识当前验证节点已加入的有效组
 
 
+# 主网自动更新程序使用说明
+
+自动更新程序包含在主网包gzv_***_v1.0.6.zip及以后的版本里，Mac/Linux为updater文件，windows为updater.exe文件，使用自动更新程序：
+
+
+### 1. Mac/Linux用户使用自动更新升级时请在终端运行 `./updater`
+
+### 2. Windows用户使用自动更新升级时请直接双击`updater.exe`文件，或命令行执行`updater.exe`
+
+
+> 注意: 执行自动更新操作前，请确认已停止挖矿程序，否则可能更新文件无法替换成功，或者替换了但是跑的程序并不是替换后的最新版。
+> 说明：下载的最新包在update目录，被替换的文件老版本备份在backup目录
+
+
+
 
 # 常见问题答疑
 
