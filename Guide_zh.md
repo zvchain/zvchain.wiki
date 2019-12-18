@@ -17,7 +17,7 @@
 
 根据您使用的操作系统，下载对应的 `GZV` 程序：
 
-> [主网点此下载](https://github.com/zvchain/zvchain/releases/tag/v1.0.5)
+> [主网点此下载](https://github.com/zvchain/zvchain/releases/tag/v1.0.6)
 > 
 > [测试网点此下载](https://github.com/zvchain/zvchain/releases/tag/v1.0.5-beta1 )
 > 
