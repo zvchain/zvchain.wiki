@@ -295,8 +295,12 @@ ZVChain 区块链浏览器地址:https://explorer.zvchain.io/#/
 
 ### Q：一台电脑可以同时开多个挖矿程序吗？
 
-**A：**可以。条件是： 需在不同工作目录使用不同账号进行挖矿。但请注意，当电脑配置或网络不佳时，开多个可能效果更差。
-
+**A：**可以。条件是： 需在不同工作目录使用不同账号进行挖矿。但请注意，当电脑配置或网络不佳时，开多个可能效果更差；另外，启动节点时需加端口号参数把端口号错开，mac/linux修改文件miner.sh在`./gzv miner***` 这行后面加端口号（具体值请自行错开），类似：
+`./gzv miner --chainid 1 --password 12345 --port 8102`
+windows修改文件miner.bat在`gzv.exe miner **`这行加端口号，具体值请自行错开，类似：
+`gzv.exe miner --chainid 1 --password 12345 --port 8102
+pause
+`
  
 
 ### Q：多台电脑同时挖一个地址可以吗？
