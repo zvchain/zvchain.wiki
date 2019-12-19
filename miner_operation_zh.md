@@ -2,7 +2,7 @@
 
 [查看gzv挖矿程序参数详解](https://github.com/zvchain/zvchain/wiki/miner_params_and_config_zh#miner启动参数详解)
 
-### 特别说明：一个ip启动多个挖矿节点会有通讯异常，请知晓
+### 特别说明：一个ip启动多个挖矿节点可能会有通讯异常，请知晓
 
 ### 1. 启动钱包程序
 
