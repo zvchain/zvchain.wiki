@@ -297,11 +297,15 @@ ZVChain 区块链浏览器地址:https://explorer.zvchain.io/#/
 
 **A:**  可以。条件是： 需在不同工作目录使用不同账号进行挖矿。但请注意，当电脑配置或网络不佳时，开多个可能效果更差；另外，启动节点时需加端口号参数把端口号错开。
 1. mac/linux修改文件miner.sh在`./gzv miner***` 这行后面加端口号（具体值请自行错开），类似：
+
 `./gzv miner --chainid 1 --password 12345 --port 8102`
+
 2. windows修改文件miner.bat在`gzv.exe miner **`这行加端口号，具体值请自行错开，类似：
-`gzv.exe miner --chainid 1 --password 12345 --port 8102
-pause
-`
+
+`gzv.exe miner --chainid 1 --password 12345 --port 8102`
+
+`pause`
+
  
 
 ### Q：多台电脑同时挖一个地址可以吗？
@@ -321,7 +325,7 @@ pause
 **A:**  常见的冻结问题都是因为“没完成同步”就进行了质押，这样会在建组时候被判定为不在线而被冻结。冻结之后的操作方法如下：
 
 1. 等待一个小时后先minerabort暂停挖矿，恢复矿工状态至“prepared”，
-2. stakeadd （已经质押500个的，不增加质押的可以直接设置-stake 0个币）进行重新激活矿工状态至“normal”。
+2. stakeadd （已经质押500个的，不增加质押的可以直接设置-value 0个币）进行重新激活矿工状态至“normal”。
 
 **Tips:**  发送暂停挖矿和增加质押时请确保本地数据同步已完成，否则可能建组响应不及时被再次冻结。
 
