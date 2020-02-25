@@ -58,7 +58,8 @@ body 格式如下：
 - [Gzv_minerPoolInfo](#gzv_minerpoolinfo-)
 - [Gzv_minerInfo](#gzv_minerinfo-)
 - [Gzv_transDetail](#gzv_transdetail-)
-- [Gzv_queryAccountData](#gzv_queryaccountdata-)
+- [Gzv_checkPointAt](#gzv_checkPointAt-)
+- [Gzv_latestCheckPoint](#gzv_latestCheckPoint-)
 
 
 
@@ -1062,6 +1063,146 @@ print(response.json())
     "jsonrpc": "2.0",
     "id": 1,
     "result": [10] 
+}
+```
+
+### Gzv_checkPointAt [⇧](#json-rpc-methods)
+
+查询块高的checkpoint
+
+#### Parameters
+
+1. `uint`-查询的块高
+
+#### Example Parameters
+
+```json
+"params": [
+        1
+ ]
+```
+
+#### Returns
+
+`Object`- checkpoint的块信息
+
+#### Example
+
+```python
+# Request
+import json
+import requests
+url = 'http://node1.zvchain.io:8101/'
+payload = {
+    "method": "Gzv_checkPointAt",
+    "params": [
+         1
+    ],
+    "jsonrpc": "2.0",
+    "id": 1
+}
+headers = {
+  'Content-Type': 'application/json'
+}
+response = requests.post(url, headers=headers, data=json.dumps(payload))
+print(response.json())
+
+```
+
+```json
+// Response
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+        "Hash": "0xa8752696d2c62f1915839847d1b4cabc47db12bc6d53a23b3737cc3ddec99cf9",
+        "Height": 514159,
+        "PreHash": "0xdee31c46af9e65105b1390cc8a8a6bd61a4623a465db3de52ce71c877deb905a",
+        "Elapsed": 2800,
+        "ProveValue": "A//oOoZq6zTtlFVUcQwk4e1vYSMYCZasThIs/842T8qPixAI7HeelZ/L5f2YxgYqoQEgB5BKwxzOL0Ti1FrJ7dH1X7TtCyTOWeRBms/f7ygY",
+        "TotalQN": 2469205,
+        "CurTime": 1582620197058,
+        "Castor": "p8aoUAYVO3v3DCJfuyQQ1HZazfIKiKnRi/G7+0w+w1Y=",
+        "Group": "0x9e66b6859fdd1b6830a4f470293c7e6d4983c73436ee4db88f5ca5e0cdbc30a1",
+        "Signature": "C+vl1kgE2wU9VIYSqgB2wwGnVS86Guw92dbARBLIEiEB",
+        "Nonce": 1,
+        "TxTree": "0x42be24c072dbeeb9aed6fe5bacd64932c9c9075fa2baac37e1e2f992f6bce808",
+        "ReceiptTree": "0xaf8664df32859cf3df3f1417c96ec77c046683e44111f5faaf8619342ed20af6",
+        "StateTree": "0x01e6f10b0cd887258ff8ff4dfc50d32dc3fd4579342113f5d26778102119c3d0",
+        "ExtraData": null,
+        "Random": "ErDOneqsFnKgxD8x2QyR5MLNYRBOOb3Bp3F6RyjjDyUB",
+        "GasFee": 0
+    }
+}
+```
+
+### Gzv_latestCheckPoint [⇧](#json-rpc-methods)
+
+查询最新的checkpoint
+
+#### Parameters
+
+
+
+#### Example Parameters
+
+```json
+"params": [
+        
+ ]
+```
+
+#### Returns
+
+`Object`-checkpoint的块信息
+
+#### Example
+
+```python
+# Request
+import json
+import requests
+url = 'http://node1.zvchain.io:8101/'
+payload = {
+    "method": "Gzv_latestCheckPoint",
+    "params": [
+         
+    ],
+    "jsonrpc": "2.0",
+    "id": 1
+}
+headers = {
+  'Content-Type': 'application/json'
+}
+response = requests.post(url, headers=headers, data=json.dumps(payload))
+print(response.json())
+
+```
+
+```json
+// Response
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+        "Hash": "0xa8752696d2c62f1915839847d1b4cabc47db12bc6d53a23b3737cc3ddec99cf9",
+        "Height": 514159,
+        "PreHash": "0xdee31c46af9e65105b1390cc8a8a6bd61a4623a465db3de52ce71c877deb905a",
+        "Elapsed": 2800,
+        "ProveValue": "A//oOoZq6zTtlFVUcQwk4e1vYSMYCZasThIs/842T8qPixAI7HeelZ/L5f2YxgYqoQEgB5BKwxzOL0Ti1FrJ7dH1X7TtCyTOWeRBms/f7ygY",
+        "TotalQN": 2469205,
+        "CurTime": 1582620197058,
+        "Castor": "p8aoUAYVO3v3DCJfuyQQ1HZazfIKiKnRi/G7+0w+w1Y=",
+        "Group": "0x9e66b6859fdd1b6830a4f470293c7e6d4983c73436ee4db88f5ca5e0cdbc30a1",
+        "Signature": "C+vl1kgE2wU9VIYSqgB2wwGnVS86Guw92dbARBLIEiEB",
+        "Nonce": 1,
+        "TxTree": "0x42be24c072dbeeb9aed6fe5bacd64932c9c9075fa2baac37e1e2f992f6bce808",
+        "ReceiptTree": "0xaf8664df32859cf3df3f1417c96ec77c046683e44111f5faaf8619342ed20af6",
+        "StateTree": "0x01e6f10b0cd887258ff8ff4dfc50d32dc3fd4579342113f5d26778102119c3d0",
+        "ExtraData": null,
+        "Random": "ErDOneqsFnKgxD8x2QyR5MLNYRBOOb3Bp3F6RyjjDyUB",
+        "GasFee": 0
+    }
 }
 ```
 
