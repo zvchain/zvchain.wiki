@@ -115,16 +115,8 @@ connect -host https://api.firepool.pro:8101
 > 
 > https://api.firepool.pro:8101
 >
-> https://api.ghostminer.in:8101
->
 > https://api.jokechain.cc:8101
 > 
-> TestNet Node List：
->
-> http://node1.zvchain.io:8101
->
-> http://node2.zvchain.io:8101
->
 
 #### Tips：
 
