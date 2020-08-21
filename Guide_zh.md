@@ -19,8 +19,6 @@
 
 > [主网点此下载](https://github.com/zvchain/zvchain/releases/tag/v1.0.11)
 > 
-> [测试网点此下载](https://github.com/zvchain/zvchain/releases/tag/v1.0.10-beta1 )
-> 
 
 下载完成后，请将得到的压缩包解压到本地任意位置。
 
