@@ -17,9 +17,7 @@ For best experience, we recommend：
 The `GZV` mining program is available for the following operating systems：
 
 > [MainNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.11)
-> 
-> [TestNet Click Here To Download](https://github.com/zvchain/zvchain/releases/tag/v1.0.10-beta1 )
-> 
+>  
 
 Once you finished downloading, please extract the package to a local directory.
 Note down the path for the program folder (`gzv_linux` / `gzv_mac` / `gzv_windows`) as we'll need to access this folder later in this manual.
